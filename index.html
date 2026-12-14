@@ -1,140 +1,278 @@
-<!doctype html>
-<html>
-  <head>
-    <!-- Page setup -->
-    <meta charset="utf-8">
-    <title>Kwaku Peprah Adjei</title>
-    <meta name="description" content="A brief description of your site for search engines">
-    <meta name="Publications" content="Information about the author here">
-    <meta name="Scientific interests" content="Information about the author here">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
-    <link rel="icon" type="image/png" href="favicon.png">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Kwaku Peprah Adjei</title>
+  <meta name="claude:search" content="A personal academic website for a statistician working on biodiversity data. Visitors switch between tabs for an about page, research themes, a publication list, software, a blog and contact links. It has a deep green header with a contour-map illustration and clean white reading pages, like a researcher homepage or academic portfolio.">
+  <meta name="description" content="Kwaku Peprah Adjei is a statistician and researcher at the Norwegian Institute for Nature Research (NINA), developing statistical methods for biodiversity data.">
+  <meta name="author" content="Kwaku Peprah Adjei">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="favicon.png">
 
-    <!-- Stylesheets -->
-    <!-- Reset default styles and add support for google fonts -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet" type="text/css" />
-    <link href="http://fonts.googleapis.com/css?family=Roboto" rel="stylesheet" type="text/css" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Custom styles -->
-    <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
 
-    <!-- jQuery -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+  <!-- ============ HEADER ============ -->
+  <header class="hero">
+    <!-- Decorative illustration: contour lines with observation points -->
+    <svg class="hero-art" viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="1.2" opacity=".35">
+        <path d="M-20 300 C 80 250, 160 290, 260 240 S 450 170, 620 210"/>
+        <path d="M-20 260 C 90 210, 170 250, 270 200 S 440 120, 620 160"/>
+        <path d="M-20 220 C 100 170, 190 205, 280 160 S 430 80, 620 110"/>
+        <path d="M-20 180 C 110 130, 210 160, 300 120 S 430 40, 620 60"/>
+        <path d="M60 330 C 120 300, 200 320, 300 290 S 480 250, 620 270"/>
+        <ellipse cx="430" cy="150" rx="70" ry="38"/>
+        <ellipse cx="430" cy="150" rx="40" ry="20"/>
+        <ellipse cx="430" cy="150" rx="15" ry="7"/>
+      </g>
+      <g fill="currentColor">
+        <circle cx="410" cy="140" r="4"/><circle cx="445" cy="158" r="4"/><circle cx="428" cy="168" r="3"/>
+        <circle cx="455" cy="138" r="3"/><circle cx="398" cy="160" r="3"/><circle cx="470" cy="150" r="3"/>
+        <circle cx="300" cy="200" r="3"/><circle cx="520" cy="110" r="3"/><circle cx="350" cy="250" r="3"/>
+        <circle cx="560" cy="200" r="3"/><circle cx="240" cy="160" r="3"/>
+      </g>
+      <g fill="none" stroke="#f2c14e" stroke-width="2">
+        <rect x="380" y="100" width="22" height="22"/><rect x="502" y="186" width="22" height="22"/><rect x="286" y="240" width="22" height="22"/>
+      </g>
+    </svg>
 
-    <!-- Want to add Bootstrap? -->
-    <!-- Visit: https://getbootstrap.com/docs/4.3/getting-started/introduction/ -->
-
-  </head>
-
-  <body>
-
-    <header id="header">
-      <img src="logo.jpg">
-      <h1>Kwaku Peprah Adjei</h1>
-
-      <!-- Menu link fragment #id should match a div id. Example: <a href="#home"> links to <div id="home"></div>  -->
-      <ul class="main-menu">
-        <li><a href="#Home">Home</a></li>
-        <li><a href="#Publications">Publications</a></li>
-        <li><a href="#Interests">Interests</a></li>
-        <li><a href="#Contact">Contact</a></li>
-      </ul>
-    </header>
-
-    <div id="container">
-      <div class="inner">
-        <div id="content">
-
-          <div id="Home" class="content-region hide">
-            <h2>Home</h2>
-            <p>
-              Welcome to my personal website. It's great to have you view works and show your interest in collaborating. <br>
-
-              I am a Christian, a minister of the gospel, a leadership coach, and a Statistician. <br>
-
-              My research work is focused on developing statistical methods to account for biases in biodiversity data. My modelling competencies span a wide range of ecological models: Species Distribution Model, Spatio-temporal modelling, Integrated Distribution/Population modelling, etc. <br>
-
-              I am also particularly interested in how Statistics can be applied to theological and daily church affairs. <br>
-
-              I am currently employed as a Researcher with the Department of Terrestrial Biodiversity at the <a href="https://www.nina.no/">Norwegian Institute for Nature Research.</a>. Check my employee <a href="https://www.nina.no/Kontakt/Ansatte/Ansattinformasjon.aspx?AnsattID=16878">profile</a>  <br>
-
-            </p>
-
-            <p>
-              My educational and other competencies are enclosed in my <a href="https://github.com/Peprah94/Peprah94.github.io/blob/main/CV.docx">CV</a>.
-            </p>
-
-          </div>
-
-          <div id="Publications" class="content-region hide">
-            <h2>Publications</h2>
-            <p>
-              Here is a list of scientific publications: <br>
-
-              1. <a href="https://www.cell.com/iscience/pdf/S2589-0042(22)01784-9.pdf">Simmonds, E. G., Adjei, K. P., Andersen, C. W., Aspheim, J. C. H., Battistin, C., Bulso, N., ... & O’Hara, R. B. (2022). Insights into the quantification and reporting of model-related uncertainty across different disciplines. Iscience, 25(12).</a> <br>
-
-              2. <a href="https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(23)00279-3">Simmonds, E. G., Adjei, K. P., Cretois, B., Dickel, L., González-Gil, R., Laverick, J. H., ... & O'Hara, B. (2023). Recommendations for quantitative uncertainty consideration in ecology and evolution. Trends in Ecology & Evolution.</a> <br>
-              
-              3. <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.11092">Adjei, K. P., O'Hara, R. B., Koch, W., & Finstad, A. (2024). Modelling heterogeneity in the classification process in multi-species distribution models can improve predictive performance. arXiv preprint arXiv:2305.01989.</a> <br>
-              
-              4. <a href="https://nsojournals.onlinelibrary.wiley.com/doi/full/10.1111/ecog.07182">Adjei, Kwaku Peprah., Nick, Isaac., Mancini, Francesca., O’Hara, Robert Bob., Carvell, Claire (2024). Integrating data from different taxonomic resolutions to better estimate community alpha diversity.</a> <br>
-              
-              5. <a href="https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/3153065/Kwaku%20Peprah%20Adjei.pdf?sequence=1">Adjei, K. P. (2024). A Statistical Framework for Modelling Biodiversity Data.</a> <br>
-
-            </p>
-
-            <p>
-              Here is a list of preprints of scientific work yet to be published: <br>
-
-              1. <a href="https://arxiv.org/pdf/2311.06755.pdf">Adjei, Kwaku Peprah., Mostert, Philip., Sicacha-Parada, Jorge., Skarstein, Emma., O’Hara, Robert Bob (2023) The point process framework for integrated modelling of biodiversity data.</a> <br>
-
-              2. <a href="https://www.authorea.com/users/434410/articles/674636-a-structural-model-for-the-process-of-collecting-biodiversity-data">Adjei, Kwaku Peprah., Sicacha-Parada, Jorge., O’Hara, Robert Bob., Steinsland, Ingelin (2023). A structural model for the process of collecting biodiversity data</a> <br>
-
-              3. <a href="https://arxiv.org/abs/2401.06515">Adjei, K. P., Cooke, R., Isaac, N., & O'Hara, R. B. (2024). A sequential Monte Carlo algorithm for data assimilation problems in ecology. arXiv preprint arXiv:2401.06515..</a> <br>
-
-              4. Adjei, K. P. (2019). Diagnosing model deviations in the N-Mixture models: A case study of Binomial N-Mixture models (Master's thesis, NTNU).
-            <p>
-
-            <p>
-              Here is a list of R-packages written: <br>
-
-              1. <a href="https://github.com/Peprah94/nimMCMCSMCupdates">nimMCMCSMCupdates</a>: an R-package for Sequential Monte Carlo methods for data assimilation problems in ecology <br>
-
-              2. <a href="https://github.com/Peprah94/nimbIMC">nimbIMC</a>: an R-package for using NIMBLE to implement Markov Chain Monte Carlo with Integrated Nested Laplace approximation.
-            </p>
-          </div>
-
-           <div id="Interests" class="content-region hide">
-            <h2>Interests</h2>
-            <p>
-              My research is focused on developing statistical methods to account for biases in biodiversity data. My modelling competencies span a wide range of ecological models: Species Distribution Model, Spatio-temporal modelling, Integrated Distribution/Population modelling, etc. <br>
-
-            </p>
-          </div>
-
-          <div id="Contact" class="content-region hide">
-            <h2>Contact</h2>
-            <p>
-              I can be contacted through my media handles: <a href="https://www.linkedin.com/in/kwaku-peprah-adjei-282455144/">LinkedIN</a>, <a href="https://www.facebook.com/peprah.kaytee">Facebook</a>, <a href="https://orcid.org/0000-0002-1506-7086">Orchid ID</a> and <a href="https://www.researchgate.net/profile/Kwaku-Adjei-2">Reserachgate</a>.
-            </p>
-
-              <p>
-              My educational and other competencies are enclosed in my <a href="https://github.com/Peprah94/Peprah94.github.io/blob/main/annualReport.html">CV</a>.
-            </p>
-            
-          </div>
-
-        </div>
+    <div class="wrap hero-inner">
+      <div class="avatar">
+        <img src="logo.jpg" alt="Portrait of Kwaku Peprah Adjei" onerror="this.remove()">
+        <span aria-hidden="true">KPA</span>
+      </div>
+      <div>
+        <h1>Kwaku Peprah Adjei</h1>
+        <p class="role">Statistician &middot; Researcher, Department of Terrestrial Biodiversity<br>
+          <a href="https://www.nina.no/en/our-employees/kwaku-peprah-adjei">Norwegian Institute for Nature Research (NINA)</a></p>
+        <ul class="links">
+          <li><a href="https://scholar.google.com/citations?user=KajtQiUAAAAJ&amp;hl=en">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0002-1506-7086">ORCID</a></li>
+          <li><a href="https://github.com/Peprah94">GitHub</a></li>
+          <li><a href="https://www.researchgate.net/profile/Kwaku-Adjei-2">ResearchGate</a></li>
+          <li><a href="https://www.linkedin.com/in/kwaku-peprah-adjei-282455144/">LinkedIn</a></li>
+          <li><a href="CV.docx">CV</a></li>
+        </ul>
       </div>
     </div>
+  </header>
 
-    <footer>
-      <h3>Social media handles</h3>
-        <a href="https://github.com/Peprah94/Peprah94.github.io/blob/main/CV.docx">CV</a> <a href="https://www.linkedin.com/in/kwaku-peprah-adjei-282455144/">LinkedIN</a> <a href="https://www.facebook.com/peprah.kaytee">Facebook</a> <a href="https://orcid.org/0000-0002-1506-7086">Orchid ID</a> <a href="https://www.researchgate.net/profile/Kwaku-Adjei-2">Reserachgate</a>
-    </footer>
+  <!-- ============ NAVIGATION ============ -->
+  <!-- Each link's #name must match a section id below -->
+  <nav class="tabs" aria-label="Main">
+    <div class="wrap">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#software">Software</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-    <!-- Load additional JS scripts here -->
-    <script type="text/javascript" src="script.js"></script>
+  <main class="wrap">
 
-  </body>
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="view">
+      <h2>About</h2>
+      <p class="lead">I develop statistical methods that account for biases in biodiversity data, so that ecological conclusions rest on sound inference.</p>
+      <p>I am a researcher in the Department of Terrestrial Biodiversity at the <a href="https://www.nina.no/en/our-employees/kwaku-peprah-adjei">Norwegian Institute for Nature Research (NINA)</a>. My modelling work spans species distribution models, spatio-temporal models and integrated distribution and population models, with a particular focus on combining data from different sources, such as structured surveys and citizen science, in a single coherent framework.</p>
+      <p>I completed my PhD in statistics at the Norwegian University of Science and Technology (NTNU) in 2024, with the thesis <em>A Statistical Framework for Modelling Biodiversity Data</em>.</p>
+      <p>Beyond research, I am a minister of the gospel and a leadership coach, and I am interested in how statistics can be applied to theological questions and the everyday work of the church.</p>
+      <p>I welcome conversations about collaboration. See the <a href="#contact">contact</a> page, or read my <a href="CV.docx">CV</a>.</p>
+
+      <div class="cards">
+        <a class="card" href="#publications"><strong>Publications</strong><span>Journal articles, preprints and theses</span></a>
+        <a class="card" href="#software"><strong>Software</strong><span>R packages for ecological inference</span></a>
+        <a class="card" href="#blog"><strong>Blog</strong><span>Notes on statistics, ecology and more</span></a>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section id="research" class="view">
+      <h2>Research</h2>
+      <p class="lead">Biodiversity data are rarely collected by design. My work builds models that describe how data were collected, so that the ecological signal can be separated from the sampling process.</p>
+      <div class="themes">
+        <article>
+          <h3>Bias in biodiversity data</h3>
+          <p>Modelling the observation and data-collection process, including misclassification of species and uneven sampling effort, to reduce bias in estimates of distribution and diversity.</p>
+        </article>
+        <article>
+          <h3>Integrated models</h3>
+          <p>Point-process and integrated distribution and population models that combine structured surveys, opportunistic records and data at different taxonomic resolutions.</p>
+        </article>
+        <article>
+          <h3>Spatio-temporal modelling</h3>
+          <p>Species distribution and spatio-temporal models for how populations and communities change across landscapes and through time.</p>
+        </article>
+        <article>
+          <h3>Computational methods</h3>
+          <p>Sequential Monte Carlo, MCMC and INLA-based approaches for fitting and updating complex ecological models efficiently.</p>
+        </article>
+        <article>
+          <h3>Uncertainty</h3>
+          <p>How model-related uncertainty is quantified and reported in ecology, evolution and beyond.</p>
+        </article>
+        <article>
+          <h3>Statistics and the church</h3>
+          <p>Applying statistical thinking to theological questions and to everyday church affairs.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PUBLICATIONS ============ -->
+    <!-- To add a paper: copy one <li> block and edit it. Newest first. -->
+    <section id="publications" class="view">
+      <h2>Publications</h2>
+      <p>For the most up-to-date list and citation counts, see my <a href="https://scholar.google.com/citations?user=KajtQiUAAAAJ&amp;hl=en">Google Scholar profile</a>.</p>
+
+      <div class="filters" role="group" aria-label="Filter publications">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="article" aria-pressed="false">Journal articles</button>
+        <button type="button" data-f="preprint" aria-pressed="false">Preprints</button>
+        <button type="button" data-f="thesis" aria-pressed="false">Theses</button>
+      </div>
+
+      <ol class="pubs">
+        <li data-type="article">
+          <span class="year">2024</span>
+          <div>
+            <a class="title" href="https://nsojournals.onlinelibrary.wiley.com/doi/full/10.1111/ecog.07182">Integrating data from different taxonomic resolutions to better estimate community alpha diversity</a>
+            <p class="authors"><b>Adjei, K. P.</b>, Isaac, N., Mancini, F., O'Hara, R. B., &amp; Carvell, C.</p>
+            <p class="venue"><em>Ecography</em> <span class="tag">Journal article</span></p>
+          </div>
+        </li>
+        <li data-type="article">
+          <span class="year">2024</span>
+          <div>
+            <a class="title" href="https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.11092">Modelling heterogeneity in the classification process in multi-species distribution models can improve predictive performance</a>
+            <p class="authors"><b>Adjei, K. P.</b>, O'Hara, R. B., Koch, W., &amp; Finstad, A.</p>
+            <p class="venue"><em>Ecology and Evolution</em> <span class="tag">Journal article</span></p>
+          </div>
+        </li>
+        <li data-type="thesis">
+          <span class="year">2024</span>
+          <div>
+            <a class="title" href="https://ntnuopen.ntnu.no/ntnu-xmlui/bitstream/handle/11250/3153065/Kwaku%20Peprah%20Adjei.pdf?sequence=1">A statistical framework for modelling biodiversity data</a>
+            <p class="authors"><b>Adjei, K. P.</b></p>
+            <p class="venue">PhD thesis, Norwegian University of Science and Technology (NTNU) <span class="tag">Thesis</span></p>
+          </div>
+        </li>
+        <li data-type="preprint">
+          <span class="year">2024</span>
+          <div>
+            <a class="title" href="https://arxiv.org/abs/2401.06515">A sequential Monte Carlo algorithm for data assimilation problems in ecology</a>
+            <p class="authors"><b>Adjei, K. P.</b>, Cooke, R., Isaac, N., &amp; O'Hara, R. B.</p>
+            <p class="venue">arXiv:2401.06515 <span class="tag">Preprint</span></p>
+          </div>
+        </li>
+        <li data-type="article">
+          <span class="year">2023</span>
+          <div>
+            <a class="title" href="https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(23)00279-3">Recommendations for quantitative uncertainty consideration in ecology and evolution</a>
+            <p class="authors">Simmonds, E. G., <b>Adjei, K. P.</b>, Cretois, B., Dickel, L., González-Gil, R., Laverick, J. H., … &amp; O'Hara, R. B.</p>
+            <p class="venue"><em>Trends in Ecology &amp; Evolution</em> <span class="tag">Journal article</span></p>
+          </div>
+        </li>
+        <li data-type="preprint">
+          <span class="year">2023</span>
+          <div>
+            <a class="title" href="https://arxiv.org/abs/2311.06755">The point process framework for integrated modelling of biodiversity data</a>
+            <p class="authors"><b>Adjei, K. P.</b>, Mostert, P., Sicacha-Parada, J., Skarstein, E., &amp; O'Hara, R. B.</p>
+            <p class="venue">arXiv:2311.06755 <span class="tag">Preprint</span></p>
+          </div>
+        </li>
+        <li data-type="preprint">
+          <span class="year">2023</span>
+          <div>
+            <a class="title" href="https://www.authorea.com/users/434410/articles/674636-a-structural-model-for-the-process-of-collecting-biodiversity-data">A structural model for the process of collecting biodiversity data</a>
+            <p class="authors"><b>Adjei, K. P.</b>, Sicacha-Parada, J., O'Hara, R. B., &amp; Steinsland, I.</p>
+            <p class="venue">Authorea <span class="tag">Preprint</span></p>
+          </div>
+        </li>
+        <li data-type="article">
+          <span class="year">2022</span>
+          <div>
+            <a class="title" href="https://www.cell.com/iscience/pdf/S2589-0042(22)01784-9.pdf">Insights into the quantification and reporting of model-related uncertainty across different disciplines</a>
+            <p class="authors">Simmonds, E. G., <b>Adjei, K. P.</b>, Andersen, C. W., Aspheim, J. C. H., Battistin, C., Bulso, N., … &amp; O'Hara, R. B.</p>
+            <p class="venue"><em>iScience</em>, 25(12) <span class="tag">Journal article</span></p>
+          </div>
+        </li>
+        <li data-type="thesis">
+          <span class="year">2019</span>
+          <div>
+            <span class="title">Diagnosing model deviations in the N-mixture models: a case study of binomial N-mixture models</span>
+            <p class="authors"><b>Adjei, K. P.</b></p>
+            <p class="venue">Master's thesis, Norwegian University of Science and Technology (NTNU) <span class="tag">Thesis</span></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ SOFTWARE ============ -->
+    <section id="software" class="view">
+      <h2>Software</h2>
+      <p>R packages I have written to make these methods available to others.</p>
+      <div class="themes">
+        <article>
+          <h3><a href="https://github.com/Peprah94/nimMCMCSMCupdates">nimMCMCSMCupdates</a></h3>
+          <p>Sequential Monte Carlo methods for data assimilation problems in ecology, built on NIMBLE.</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/Peprah94/nimbIMC">nimbIMC</a></h3>
+          <p>Uses NIMBLE to combine Markov chain Monte Carlo with the integrated nested Laplace approximation (INLA).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ BLOG ============ -->
+    <!-- Posts are listed in posts/posts.json and written as Markdown files in posts/ -->
+    <section id="blog" class="view">
+      <h2>Blog</h2>
+      <p>Notes on statistics, ecology, research life and more.</p>
+      <div id="post-list" class="post-list"><p class="muted">Loading posts…</p></div>
+    </section>
+
+    <!-- A single post is shown here (address: #post-your-post-name) -->
+    <section id="post" class="view">
+      <a class="back" href="#blog">&larr; All posts</a>
+      <article id="post-body" class="prose"></article>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="view">
+      <h2>Contact</h2>
+      <p>I am happy to hear about collaborations, questions about my work or speaking invitations. My contact details are on my <a href="https://www.nina.no/en/our-employees/kwaku-peprah-adjei">NINA employee page</a>.</p>
+      <ul class="contact-list">
+        <li><span>Work profile</span><a href="https://www.nina.no/en/our-employees/kwaku-peprah-adjei">Norwegian Institute for Nature Research</a></li>
+        <li><span>Google Scholar</span><a href="https://scholar.google.com/citations?user=KajtQiUAAAAJ&amp;hl=en">Publications and citations</a></li>
+        <li><span>ORCID</span><a href="https://orcid.org/0000-0002-1506-7086">0000-0002-1506-7086</a></li>
+        <li><span>GitHub</span><a href="https://github.com/Peprah94">Peprah94</a></li>
+        <li><span>ResearchGate</span><a href="https://www.researchgate.net/profile/Kwaku-Adjei-2">Kwaku Adjei</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/kwaku-peprah-adjei-282455144/">Kwaku Peprah Adjei</a></li>
+        <li><span>Facebook</span><a href="https://www.facebook.com/peprah.kaytee">peprah.kaytee</a></li>
+        <li><span>CV</span><a href="CV.docx">Download CV</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="yr">2026</span> Kwaku Peprah Adjei</span>
+      <span><a href="https://scholar.google.com/citations?user=KajtQiUAAAAJ&amp;hl=en">Scholar</a> &middot; <a href="https://orcid.org/0000-0002-1506-7086">ORCID</a> &middot; <a href="https://github.com/Peprah94">GitHub</a></span>
+    </div>
+  </footer>
+
+  <!-- Markdown renderer for blog posts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+  <script src="script.js"></script>
+</body>
 </html>

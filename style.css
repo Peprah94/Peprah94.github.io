@@ -112,3 +112,5 @@ footer a { color: #fff; }
   .pubs li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .contact-list li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }
+.pubs li:only-child { display: block; }
+.note { padding: 14px 18px; background: var(--panel); border-left: 3px solid var(--link); border-radius: 6px; }

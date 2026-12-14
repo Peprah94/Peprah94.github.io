@@ -1,0 +1,7 @@
+# Titles to leave off the website, one per line.
+# Use this for Scholar entries that are wrong, or for preprints whose published
+# version has a different title (exact duplicates are removed automatically).
+# The start of the title is enough. Lines starting with # are ignored.
+
+How is model-related uncertainty quantified and reported in different disciplines
+A Probabilistic Generating Process of Citizen Science Data
